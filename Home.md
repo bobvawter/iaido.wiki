@@ -15,8 +15,8 @@ configuration for an existing network service, and point your app at
 
 ## Features
 
-* Enhance existing application stacks without code changes
 * In-region connection distribution and tiered fail-over/fail-back.
+* Automatic, latency-aware tiering
 * Minimal CPU, memory, and latency footprint, using the
   [`splice`](https://en.wikipedia.org/wiki/Splice_(system_call)) system
   call where available.
