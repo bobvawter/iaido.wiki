@@ -41,8 +41,9 @@ frontends:
             forcePromotionAfter: 0s
             # maxBackendConnections acts on a per-target basis to limit the total
             # number of concurrent connections. A zero value implies no limit.
-            # The limit can be adjusted downwards 
-            # 
+            #
+            # If the limit is reduced to below the current number of connections,
+            # excess connections will be pruned over the next maintenanceTime.
             maxBackendConnections: 0
             # Each target associates a port number with one or more hostnames or IP
             # addresses to connect to.
