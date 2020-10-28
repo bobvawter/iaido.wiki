@@ -1,2 +1,2 @@
-* [Configuration](github.com/bobvawter/iaido/wiki/Configuration)
+* [Configuration](https://github.com/bobvawter/iaido/wiki/Configuration)
 * [Releases](https://github.com/bobvawter/iaido/releases)
