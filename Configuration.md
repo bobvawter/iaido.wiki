@@ -10,7 +10,7 @@ iaido  --config iaido.yaml \
        --bootstrap 26257:127.0.0.1:26260 \
        --bootstrap 8080:127.0.0.3:8080   \
        --bootstrap 8080:127.0.0.4:8080   \
-       --bootstrap 8080:127.0.0.5:8080   \
+       --bootstrap 8080:127.0.0.5:8080
 ```
 
 ```yaml
