@@ -16,7 +16,7 @@ configuration for an existing network service, and point your app at
 ## Features
 
 * In-region connection distribution and tiered fail-over/fail-back.
-* Automatic, latency-aware tiering
+* Automatic, latency-aware tiering.
 * Minimal CPU, memory, and latency footprint, using the
   [`splice`](https://en.wikipedia.org/wiki/Splice_(system_call)) system
   call where available.
@@ -24,7 +24,7 @@ configuration for an existing network service, and point your app at
   * Iaido will poll its configuration file for changes, or you can send
     a `kill -HUP` to force an immediate reload.
 * Expands multi-A and multi-AAAA DNS records that may be published by an
-  existing service mesh (e.g. a Kubernetes "headless" service)
+  existing service mesh (e.g. a Kubernetes "headless" service).
 
 ## Quickstart
 
@@ -48,6 +48,11 @@ listening on 127.0.0.1:8080
 
 The syntax for the binding is `<local port>:<remote host>:<remote port>`
 and is similar to that used with SSH port-forwarding.
+
+## Distribution
+
+* [`bobvawter/iaido`](https://hub.docker.com/r/bobvawter/iaido) on DockerHub
+* Individual binaries from [github releases](https://github.com/bobvawter/iaido/releases)
 
 ## Demos
 
